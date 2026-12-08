@@ -12,6 +12,8 @@ from functools import lru_cache
 from pathlib import Path
 
 CASES_DIR = Path(__file__).parent / "cases"
+if not CASES_DIR.is_dir():
+    CASES_DIR = Path(__file__).parent
 
 REQUIRED = [
     "id", "case", "suspects", "evidence", "links", "default_link", "hints",
